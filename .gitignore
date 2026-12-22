@@ -1,0 +1,8 @@
+build/
+plugins/
+.vs/
+*.user
+local/
+*.bak*
+*.rlghost
+*.csv
